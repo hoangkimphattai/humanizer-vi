@@ -1,5 +1,7 @@
 # Humanizer VI (`v4.2.0-vi`)
 
+[![Check package](https://github.com/hoangkimphattai/humanizer-vi/actions/workflows/validate.yml/badge.svg)](https://github.com/hoangkimphattai/humanizer-vi/actions/workflows/validate.yml)
+
 Khử dấu vết AI cho văn bản tiếng Việt và tiếng Anh, giữ nguyên dữ kiện gốc.
 
 Repo này fork từ [blader/humanizer](https://github.com/blader/humanizer) (MIT License, Siqi Chen). Ngoài 26 dấu hiệu AI gốc (`§1-§26`), bản Việt hóa thêm **Nhóm G (`§27-§32`)** cho tiếng Việt và chia theo **6 thể loại thực tế**: blog, tài liệu kỹ thuật, luận văn học thuật, văn nói thường ngày, email/báo cáo công sở và văn bản Hành chính / Quy phạm pháp luật / khối Đảng.
