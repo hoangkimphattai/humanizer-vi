@@ -1,20 +1,12 @@
 {
   "name": "humanizer",
   "description": "Khử dấu vết AI cho văn bản Tiếng Việt & Tiếng Anh, giữ nguyên dữ kiện, code, trích dẫn.",
-  "version": "4.1.0-vi",
+  "version": "4.2.0-vi",
   "author": {
     "name": "HKPT (forked from blader)"
   },
   "homepage": "https://github.com/hoangkimphattai/humanizer-vi",
   "repository": "https://github.com/hoangkimphattai/humanizer-vi",
   "license": "MIT",
-  "keywords": [
-    "vietnamese",
-    "tieng-viet",
-    "writing",
-    "editing",
-    "humanize",
-    "prose",
-    "style"
-  ]
+  "keywords": ["vietnamese", "tieng-viet", "writing", "editing", "humanize", "prose", "style"]
 }

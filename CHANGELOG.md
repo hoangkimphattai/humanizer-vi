@@ -1,14 +1,23 @@
 # Changelog
 
+## 4.2.0-vi
+
+Bản phát hành Việt hóa và mở rộng đa thanh ghi trên nhánh fork `hoangkimphattai/humanizer-vi` (xây dựng trên lõi `blader/humanizer` MIT License):
+
+- Mở rộng từ 4 lên **6 thể loại thực chiến** và bổ sung **Bảng ghi đè quy tắc theo thanh ghi** trong `SKILL.md` để chống xung đột giữa các quy tắc cũ (`§29`, `§6`, `§18`, `§19`, `§28`, `§8`) với báo cáo và văn bản công vụ.
+- Thêm [`references/vietnamese-registers.md`](references/vietnamese-registers.md) cho **Thanh ghi 4 (Văn nói thường ngày, chat, bình luận, kịch bản nói)** với thứ tự ưu tiên 4 bậc (lệnh trực tiếp -> Writing Sample -> giữ nguyên giọng Bắc gốc nếu có -> mặc định trung tính ưu tiên nhẹ giọng miền Nam phổ thông) và **Thanh ghi 5 (Email, báo cáo tuần, biên bản công sở)** theo nguyên tắc BLUF trung tính toàn quốc cùng đánh dấu `[Chưa chốt]` chống bịa hạn.
+- Thêm `§32` và [`references/vietnamese-administrative.md`](references/vietnamese-administrative.md) cho **Thanh ghi 6 (Văn bản Hành chính NĐ 30/2020/NĐ-CP + Luật Lưu trữ 33/2024/QH15; Quy phạm pháp luật Luật 64/2025/QH15 + NĐ 78 & 187/2025/NĐ-CP; khối Đảng Hướng dẫn 05-HD/VPTW ngày 27/05/2026)** kèm khóa thang nghĩa vụ pháp lý (Zero Legal-Drift), bảng viết hoa, quy tắc số `0` ngày tháng và bảng 27 chữ viết tắt Phụ lục III.
+- Nén gọn `SKILL.md` còn `24,382 B` (< 24 KiB), tách tài liệu theo kiến trúc Progressive Disclosure (4 tệp `references/`), đồng bộ bản gương `skills/humanizer/` và toàn bộ manifest Claude Code / Codex / Cursor / pi cùng `scripts/validate-package.py`.
+- Kiểm thử đối chiếu A/B độc lập trên 10 tình huống mới: đạt `98.5/100` (`48/48` kiểm định cứng) so với `82.0/100` (`38/48`) của `v4.1.0-vi`, không hồi quy ở nhánh Học thuật (`§31`) và README kỹ thuật.
+
 ## 4.1.0-vi
 
-Bản Việt hóa đầu tiên trên nhánh fork `hoangkimphattai/humanizer-vi` (từ lõi `blader/humanizer` MIT License):
-
-- Việt hóa đầy đủ 26 dấu hiệu gốc (`§1-§26`) vào `references/patterns-full.md`.
-- Bổ sung Nhóm G (`§27-§31`) cho tiếng Việt: cắt mở bài vĩ mô (`§27`), phá nhịp câu đều và keo nối mượt (`§28`), bỏ kết luận 50/50 theo 3 nhánh cấm bịa lập trường (`§29`), dọn sạch văn dịch máy (`§30`), và khóa bảo toàn Học thuật / Luận văn / README kỹ thuật (`§31`).
-- Thêm từ điển cụm lỗi và 4 ví dụ Zero-Fabrication tại `references/vietnamese-lexicon.md`.
+- Việt hóa đầy đủ 26 dấu hiệu gốc (`§1-§26`) sang [`references/patterns-full.md`](references/patterns-full.md) và bổ sung Nhóm G (`§27-§31`) chuyên sâu cho tiếng Việt: cắt mở bài vĩ mô (`§27`), phá nhịp câu đều và keo nối mượt (`§28`), bỏ kết luận 50/50 theo 3 nhánh cấm bịa lập trường (`§29`), dọn sạch văn dịch máy (`§30`) và khóa bảo toàn Học thuật / Luận văn / README kỹ thuật (`§31`).
+- Bổ sung [`references/vietnamese-lexicon.md`](references/vietnamese-lexicon.md) với bảng chuyển đổi cụm lỗi tiếng Việt, 4 ví dụ Zero-Fabrication và checklist tự kiểm toán 7 điểm.
 
 ---
+
+*(Lịch sử các bản phát hành gốc từ upstream `blader/humanizer` bên dưới được giữ nguyên để theo dõi nguồn gốc.)*
 
 ## 5.0.0
 

@@ -1,56 +1,19 @@
-# Guide for agents
+# Hướng dẫn chỉnh sửa repo `humanizer-vi`
 
-This file explains how to change Humanizer without breaking its package or prompt.
+Giữ gói đồng bộ giữa bản gốc, bản gương CLI và manifest đa nền tảng để không làm hỏng CI hay lệnh cài đặt.
 
-## What this repo contains
+## Tệp chính
 
-Humanizer is an agent skill written in Markdown. `SKILL.md` is the prompt that agents read. The repo has no build step.
+- `SKILL.md` (gốc repo): prompt điều phối gồm YAML frontmatter, Ma trận 6 thể loại, Bảng ghi đè, bảng tra nhanh 32 dấu hiệu (`§1-§32`) và chi tiết Nhóm G (`§27-§32`).
+- `references/`: 4 tệp nạp theo nhánh: `patterns-full.md` (`§1-§26`), `vietnamese-lexicon.md` (`§27-§31`), `vietnamese-registers.md` (Thanh ghi 4 & 5) và `vietnamese-administrative.md` (Thanh ghi 6 / `§32`).
+- `skills/humanizer/`: bản sao khớp từng byte của `SKILL.md` và `references/*.md` cho `npx skills add` và GitHub CLI (bản ZIP tự loại bỏ qua `.gitattributes`).
+- Manifest đa nền tảng: `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `.codex-plugin/plugin.json`, `.cursor-plugin/plugin.json`, `.agents/plugins/marketplace.json`, `agents/openai.yaml`, `package.json`.
+- `scripts/validate-package.py`: script kiểm định không dùng thư viện ngoài, chạy tự động trong `.github/workflows/validate.yml`.
 
-Keep the skill portable. Do not write instructions that limit it to one or two agent tools.
+## Ràng buộc bắt buộc
 
-## Key files
-
-- `SKILL.md` at the repo root is the source of truth. It contains portable YAML metadata, editing instructions and 26 patterns grouped in six sections.
-- GitHub CLI reads a copy at `skills/humanizer/SKILL.md`. After editing the root prompt, run `cp SKILL.md skills/humanizer/SKILL.md`. Keep the copy out of ZIP downloads via `.gitattributes`.
-- `README.md` explains installation, use, and patterns.
-- `CHANGELOG.md` holds the release notes, newest first. Old notes keep the pattern numbers their release used.
-- `.claude-plugin/plugin.json` describes the Claude plugin and points its skill loader at the root `SKILL.md`.
-- `.claude-plugin/marketplace.json` lets users add this repo as a Claude marketplace.
-- `.cursor-plugin/plugin.json` describes the Cursor plugin. Omit a `skills` path so Cursor loads the root `SKILL.md`.
-- `package.json` makes the repo a pi package. Its `pi.skills` entry points at the repo root so pi loads the root `SKILL.md`. Do not add a `version` field; pi installs from git.
-- `agents/openai.yaml` holds the display name, short description, and default prompt for OpenAI-compatible agents.
-- `scripts/validate-package.py` checks package files and shared values. [Editing checks](tests/edits.md) cover behavior.
-
-## Rules for changes
-
-Keep `SKILL.md` and `README.md` in sync.
-
-- **Patterns:** Patterns are numbered from 1 without gaps, strongest and most frequent first. A new tell earns a pattern only when no existing pattern already implies it; prefer folding it into an existing pattern. If you add, remove, or renumber a pattern, update the README tables, the README section title, and every §reference. The validator derives the count from the headings and checks that README pattern names match them.
-- **Version:** Keep the same version in `SKILL.md` under `metadata.version`, the first `CHANGELOG.md` heading, `.claude-plugin/plugin.json`, `.cursor-plugin/plugin.json`, and `.codex-plugin/plugin.json`. Do not add a top-level `version` field to the skill.
-- **Compatibility:** Keep install and use instructions neutral across agents. Names such as Claude Code, Cursor, OpenCode, and Codex are examples, not limits.
-- **Description:** The plugin manifests use the first sentence of the `SKILL.md` description.
-- **Length:** Every word of `SKILL.md` is read on each use. The validator caps it at 5,500 words; a change that adds words should earn them.
-- **History:** Add a short `CHANGELOG.md` note for any behavior change or non-obvious fix.
-- **Checks:** Before publishing, run `python3 scripts/validate-package.py`, `npx skills add . --list`, `claude plugin validate .`, and `gh skill publish ./skills --dry-run`.
-
-## Writing style
-
-Use Plain Language in code comments, prompts, documentation, descriptions, validation messages, and progress reports.
-
-- Lead with the main point.
-- Use common words and active voice.
-- Keep sentences and paragraphs short.
-- Use one term for the same item.
-- Use `must` for requirements.
-- Use headings, lists, and tables when they help the reader.
-- Remove repeated or unnecessary words.
-- Limit acronyms and explain technical terms.
-- Avoid double negatives.
-- Keep exact identifiers, commands, paths, schema fields, quotations, watched phrases, and behavior-bearing examples.
-- Keep the full technical meaning.
-
-## Editing the skill
-
-- Keep the YAML metadata valid.
-- Treat the prompt below the metadata as the product.
-- Prefer a short, clear instruction over another exception or repeated explanation.
+1. Sửa `SKILL.md` hoặc tệp trong `references/` xong phải sao chép lại sang `skills/humanizer/` để giữ khớp từng byte.
+2. Giữ cùng một số `version` ở `SKILL.md` (`metadata.version`), mục đầu `CHANGELOG.md`, `.claude-plugin/plugin.json`, `.cursor-plugin/plugin.json` và `.codex-plugin/plugin.json`. Không thêm `version` ở cấp gốc YAML của `SKILL.md` hoặc trong `package.json`.
+3. Trường `description` trong mọi manifest phải khớp đúng câu đầu tiên của `description` trong `SKILL.md`.
+4. Giữ `SKILL.md` dưới `24,576 B` (< 24 KiB) và không quá `5,500` từ; dùng `LF` toàn bộ, không để dấu `—` / `–` ngắt mệnh đề trong văn hướng dẫn, mọi ví dụ Trước/Sau phải tuân thủ Zero-Fabrication và Zero Legal-Drift.
+5. Trước khi push, chạy `python3 scripts/validate-package.py`, `npx skills add . --list` và `claude plugin validate .` (nếu có CLI).

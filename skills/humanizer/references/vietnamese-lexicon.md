@@ -1,6 +1,9 @@
-# Từ điển & Ví dụ thực chiến Tiếng Việt (`§27–§31`)
+# Từ điển & Ví dụ thực chiến Tiếng Việt (`§27-§31`)
 
 Tài liệu tra cứu chuyên sâu cho Nhóm G trong `SKILL.md`, dùng khi biên tập văn bản tiếng Việt dài, bài quan điểm, luận văn/báo cáo học thuật hoặc README kỹ thuật.
+
+- Xử lý **Văn nói thường ngày, chat, kịch bản nói** hoặc **Email, báo cáo, biên bản công sở** -> đọc [`vietnamese-registers.md`](vietnamese-registers.md).
+- Xử lý **Văn bản Hành chính (NĐ 30), Quy phạm pháp luật (VBQPPL), hoặc khối Đảng (`§32`)** -> đọc [`vietnamese-administrative.md`](vietnamese-administrative.md).
 
 ---
 
@@ -51,6 +54,8 @@ Tài liệu tra cứu chuyên sâu cho Nhóm G trong `SKILL.md`, dùng khi biên
 | Lặp *"Nó..."* ở đầu 2 hoặc 3 câu liền | `It... It...` | Gọi tên đối tượng, nối câu, hoặc lược chủ ngữ tự nhiên theo tiếng Việt |
 | *những người mà... / điều mà...* | `those who... / that which...` | người [V]... / việc [V]... *(bỏ chữ "mà" thừa)* |
 
+*(Ví dụ nhanh cho `§30`: "Công cụ này được thiết kế để cho phép bạn tối ưu hóa việc quản lý tệp một cách liền mạch" -> "Công cụ này giúp bạn sắp xếp tệp gọn hơn".)*
+
 ### D. Kết luận nước đôi 50/50 rập khuôn (`§29`)
 
 | Câu kết 50/50 rập khuôn | Cách xử lý đúng theo 3 nhánh |
@@ -75,7 +80,7 @@ Tài liệu tra cứu chuyên sâu cho Nhóm G trong `SKILL.md`, dùng khi biên
 
 *(Lưu ý: Nếu người viết đã nêu sẵn chính kiến trong đề bài hoặc bản nháp, chẳng hạn đề xuất siết bài thi tốt nghiệp thay vì yêu cầu chứng chỉ ngoài, Humanizer sẽ giữ trọn lập trường đó theo Nhánh 1 của `§29` chứ không tự sáng tác thay tác giả.)*
 
-### Ví dụ 2: Luận văn / Báo cáo học thuật tiếng Việt (`§31` + `§27–§30`)
+### Ví dụ 2: Luận văn / Báo cáo học thuật tiếng Việt (`§31` + `§27-§30`)
 
 **Trước (dính `§27` mở bài vĩ mô, `§28` keo nối mượt, `§30` dịch máy, `§13` thổi phồng, `§29` kết sáo):**
 > Trong bối cảnh trí tuệ nhân tạo đang phát triển như vũ bão, việc tối ưu hóa mô hình học sâu đóng vai trò cực kỳ quan trọng trong việc nâng cao hiệu suất phân loại ảnh y tế. Hơn thế nữa, nghiên cứu này được thiết kế để thực hiện việc đánh giá hiệu quả của kiến trúc ConvNeXt trên 4.200 ảnh X-quang phổi từ một bệnh viện (Nguyen et al., 2024) một cách toàn diện. Bên cạnh đó, kết quả thực nghiệm cho thấy độ chính xác đạt 92,4% (p < 0,01), đánh dấu một bước ngoặt đáng kể. Tóm lại là, phương pháp này vừa mang lại tiềm năng lớn, vừa còn nhiều thách thức cần nghiên cứu thêm.
