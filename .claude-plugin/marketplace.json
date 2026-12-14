@@ -1,18 +1,18 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
-  "name": "humanizer",
+  "name": "humanizer-vi",
   "owner": {
-    "name": "blader",
-    "url": "https://github.com/blader"
+    "name": "hoangkimphattai",
+    "url": "https://github.com/hoangkimphattai"
   },
-  "description": "Install Humanizer as a Claude plugin.",
+  "description": "Cài đặt Humanizer bản Việt hóa (v4.2.0-vi) dưới dạng plugin cho Claude Code.",
   "plugins": [
     {
       "name": "humanizer",
       "source": "./",
-      "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
+      "description": "Khử dấu vết AI cho văn bản Tiếng Việt & Tiếng Anh, giữ nguyên dữ kiện, code, trích dẫn.",
       "license": "MIT",
-      "keywords": ["writing", "editing", "humanize", "prose", "style"]
+      "keywords": ["vietnamese", "tieng-viet", "writing", "editing", "humanize", "prose", "style"]
     }
   ]
 }

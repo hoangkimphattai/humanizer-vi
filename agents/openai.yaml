@@ -1,4 +1,4 @@
 interface:
-  display_name: "Humanizer"
-  short_description: "Make AI-written text sound like the writer"
-  default_prompt: "Use $humanizer to rewrite this text in my voice without changing its facts."
+  display_name: "Humanizer VI"
+  short_description: "Khử dấu vết AI cho văn bản Tiếng Việt & Tiếng Anh"
+  default_prompt: "Dùng $humanizer viết lại đoạn văn này cho tự nhiên như người Việt viết, giữ nguyên mọi dữ kiện gốc."

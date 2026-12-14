@@ -1,28 +1,36 @@
 {
   "name": "humanizer",
-  "version": "5.0.0",
-  "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
+  "version": "4.1.0-vi",
+  "description": "Khử dấu vết AI cho văn bản Tiếng Việt & Tiếng Anh, giữ nguyên dữ kiện, code, trích dẫn.",
   "author": {
-    "name": "blader",
-    "url": "https://github.com/blader"
+    "name": "HKPT (forked from blader)",
+    "url": "https://github.com/hoangkimphattai"
   },
-  "homepage": "https://github.com/blader/humanizer",
-  "repository": "https://github.com/blader/humanizer",
+  "homepage": "https://github.com/hoangkimphattai/humanizer-vi",
+  "repository": "https://github.com/hoangkimphattai/humanizer-vi",
   "license": "MIT",
-  "keywords": ["writing", "editing", "humanize", "prose", "style"],
+  "keywords": [
+    "vietnamese",
+    "tieng-viet",
+    "writing",
+    "editing",
+    "humanize",
+    "prose",
+    "style"
+  ],
   "skills": "./",
   "interface": {
-    "displayName": "Humanizer",
-    "shortDescription": "Make AI-written text sound like the writer",
-    "longDescription": "Humanizer rewrites AI-sounding prose so it reads like a person wrote it, without changing the facts. It targets the strongest Wikipedia signs of AI writing — not-X-but-Y contrasts, one-line closers, staged openers, forced triads, inflated claims, and chat residue — and works as an agent skill via /humanizer.",
+    "displayName": "Humanizer VI",
+    "shortDescription": "Khử dấu vết AI cho văn bản Tiếng Việt & Tiếng Anh",
+    "longDescription": "Bản Việt hóa và mở rộng từ blader/humanizer với 32 quy tắc khử dấu vết AI (§1-§32), hỗ trợ 6 thể loại thực chiến: blog, README/docs, luận văn học thuật (§31), văn nói thường ngày (ưu tiên nhẹ giọng miền Nam), email/báo cáo công sở (BLUF) và văn bản Hành chính NĐ 30, VBQPPL, khối Đảng (§32).",
     "category": "Productivity",
-    "developerName": "blader",
-    "websiteUrl": "https://github.com/blader/humanizer",
+    "developerName": "hoangkimphattai",
+    "websiteUrl": "https://github.com/hoangkimphattai/humanizer-vi",
     "logo": "./.codex-plugin/logo.png",
     "defaultPrompt": [
-      "Use $humanizer to rewrite this text in my voice without changing its facts.",
-      "Humanize this draft so it sounds like a person wrote it.",
-      "Rewrite this file's prose to remove AI writing tells."
+      "Dùng $humanizer viết lại đoạn văn này cho tự nhiên như người Việt viết, giữ nguyên mọi dữ kiện gốc.",
+      "Khử dấu vết AI và câu dịch máy cho bài viết này mà không làm sai lệch số liệu hay trích dẫn.",
+      "Chuẩn hóa văn bản hành chính này theo §32 Nghị định 30/2020/NĐ-CP và giữ nguyên nghĩa vụ pháp lý."
     ]
   }
 }

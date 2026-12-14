@@ -1,10 +1,10 @@
 {
-  "name": "humanizer",
+  "name": "humanizer-vi",
   "private": true,
-  "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
+  "description": "Khử dấu vết AI cho văn bản Tiếng Việt & Tiếng Anh, giữ nguyên dữ kiện, code, trích dẫn.",
   "license": "MIT",
-  "repository": "github:blader/humanizer",
-  "keywords": ["pi-package"],
+  "repository": "github:hoangkimphattai/humanizer-vi",
+  "keywords": ["pi-package", "vietnamese", "humanizer"],
   "pi": {
     "skills": ["./"]
   }

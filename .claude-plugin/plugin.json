@@ -1,14 +1,24 @@
 {
   "name": "humanizer",
-  "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
-  "version": "5.0.0",
+  "description": "Khử dấu vết AI cho văn bản Tiếng Việt & Tiếng Anh, giữ nguyên dữ kiện, code, trích dẫn.",
+  "version": "4.1.0-vi",
   "author": {
-    "name": "blader",
-    "url": "https://github.com/blader"
+    "name": "HKPT (forked from blader)",
+    "url": "https://github.com/hoangkimphattai"
   },
-  "homepage": "https://github.com/blader/humanizer",
-  "repository": "https://github.com/blader/humanizer",
+  "homepage": "https://github.com/hoangkimphattai/humanizer-vi",
+  "repository": "https://github.com/hoangkimphattai/humanizer-vi",
   "license": "MIT",
-  "keywords": ["writing", "editing", "humanize", "prose", "style"],
-  "skills": ["./"]
+  "keywords": [
+    "vietnamese",
+    "tieng-viet",
+    "writing",
+    "editing",
+    "humanize",
+    "prose",
+    "style"
+  ],
+  "skills": [
+    "./"
+  ]
 }

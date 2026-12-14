@@ -1,5 +1,15 @@
 # Changelog
 
+## 4.1.0-vi
+
+Bản Việt hóa đầu tiên trên nhánh fork `hoangkimphattai/humanizer-vi` (từ lõi `blader/humanizer` MIT License):
+
+- Việt hóa đầy đủ 26 dấu hiệu gốc (`§1-§26`) vào `references/patterns-full.md`.
+- Bổ sung Nhóm G (`§27-§31`) cho tiếng Việt: cắt mở bài vĩ mô (`§27`), phá nhịp câu đều và keo nối mượt (`§28`), bỏ kết luận 50/50 theo 3 nhánh cấm bịa lập trường (`§29`), dọn sạch văn dịch máy (`§30`), và khóa bảo toàn Học thuật / Luận văn / README kỹ thuật (`§31`).
+- Thêm từ điển cụm lỗi và 4 ví dụ Zero-Fabrication tại `references/vietnamese-lexicon.md`.
+
+---
+
 ## 5.0.0
 
 - Pasted text now returns just the finished rewrite. Ask to see the edits for a short explanation, or request a review for feedback without edits.
