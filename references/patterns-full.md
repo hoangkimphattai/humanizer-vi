@@ -1,6 +1,6 @@
 # Tài liệu tham chiếu đầy đủ: 26 dấu hiệu AI gốc (`§1–§26`)
 
-Bản dịch đầy đủ nhóm A đến F từ `blader/humanizer` v4.0.0, giữ nguyên từ khóa nhận diện tiếng Anh (khi sửa văn bản tiếng Anh hoặc song ngữ) và bổ sung cấu trúc tương đương tiếng Việt cho các mẫu phổ quát.
+Bản dịch đầy đủ nhóm A đến F đồng bộ theo `blader/humanizer` v5.0.2 (giữ nguyên khóa Zero-Fabrication của `humanizer-vi`, tuyệt đối không tự thêm dữ kiện ngoài nguồn), giữ nguyên từ khóa nhận diện tiếng Anh (khi sửa văn bản tiếng Anh hoặc song ngữ) và bổ sung cấu trúc tương đương tiếng Việt cho các mẫu phổ quát.
 
 ---
 
@@ -152,7 +152,7 @@ Các khuôn hình và dấu câu được áp dụng đồng loạt bất kể n
 
 ### 8. Dấu gạch ngang làm dấu nối vạn năng (`—`, `–`, ` -- `) `[Việt + Anh · Quy tắc cứng]`
 
-**Quy tắc:** Bản cuối không chứa dấu gạch ngang dài (`—`), gạch ngang ngắn (`–`) hoặc gạch nối kép (` -- `) dùng để ngắt câu/chèn vế phụ, trừ khi mẫu văn của tác giả có dùng (khi đó giữ đúng tần suất của mẫu). Thay bằng dấu phẩy, dấu chấm, dấu hai chấm, ngoặc đơn hoặc viết lại câu. Giữ nguyên mọi dấu gạch ngang/gạch nối trong code block, inline code, lệnh CLI, đường dẫn và URL.
+**Quy tắc:** Bản cuối không chứa dấu gạch ngang dài (`—`), gạch ngang ngắn (`–`) hoặc gạch nối kép (` -- `) dùng để ngắt câu/chèn vế phụ trong văn xuôi, trừ khi mẫu văn của tác giả có dùng (khi đó giữ đúng tần suất của mẫu). Thay bằng dấu phẩy, dấu chấm, dấu hai chấm, ngoặc đơn hoặc viết lại câu. **Giữ nguyên** mọi dấu gạch trong trích dẫn trực tiếp, code block, inline code, lệnh CLI, đường dẫn, cờ tham số, URL, gạch đầu dòng danh sách, `./.` công vụ, và **dải số hoặc ký hiệu chuẩn sẵn có** (`20–25 °C`, `7–2`, `tr. 12–18`, `pp. 12–18`). Luôn giữ đúng dạng bản gốc của dải số, không tự đổi `-` thành `–` hay ngược lại.
 
 **Vấn đề:** Dấu gạch ngang giúp máy né việc chọn rõ quan hệ ngữ pháp giữa hai mệnh đề nên bị rải khắp bài. Vì nhiều biên tập viên và nhà báo cũng dùng gạch ngang, một dấu lẻ là *yếu đơn lẻ*, nhưng dày đặc khắp bài là dấu hiệu rõ.
 
@@ -218,7 +218,16 @@ Dữ kiện gốc bên dưới thường đúng. Giữ dữ kiện, bóc lớp t
 
 **Cần soi:** *là minh chứng sống động* (*stands as a testament*), *bước ngoặt lịch sử / thời khắc then chốt* (*a pivotal or crucial moment*), *đóng vai trò then chốt* (*plays a key role*), *đánh dấu / định hình* (*marking or shaping the*), *nhấn mạnh tầm quan trọng* (*underscores its importance*), *phản ánh xu hướng rộng lớn hơn* (*reflects a broader*), *di sản bền vững* (*enduring/lasting legacy*), *mở đường cho* (*setting the stage for*), *bức tranh không ngừng biến đổi* (*evolving landscape*), *dấu ấn không thể phai mờ* (*indelible mark*); mẫu đoạn *"Bất chấp những thách thức này... vẫn tiếp tục phát triển mạnh mẽ"*; các mục rập khuôn *"Thách thức và Di sản"*, *"Triển vọng tương lai"*; câu kết *"Tương lai tươi sáng đang mở ra"*, *"bước đi đúng hướng"*.
 
-**Vấn đề:** Một sự kiện bình thường bị gán ý nghĩa lịch sử hoặc lời hứa tương lai sáo rỗng. Giữ nguyên dữ kiện và cắt lớp tâng bốc. Kết thúc ngay ở dữ kiện cụ thể cuối cùng, hoặc nêu kế hoạch thực tế nếu nguồn có ghi.
+**Vấn đề:** Một sự kiện bình thường bị gán ý nghĩa lịch sử, lời hứa tương lai sáo rỗng, hoặc **bịa cảnh phản ứng của một người đọc/người lạ tưởng tượng** chỉ để kịch tính hóa con số (ví dụ: *"Đó là kiểu cải thiện bạn cảm nhận rõ vào chiều thứ Ba bận rộn khi ai đó đang chờ file"*). Giữ nguyên dữ kiện và cắt lớp tâng bốc lẫn cảnh tưởng tượng đó; kết thúc ngay ở kết quả thực tế (chỉ giữ khi tác giả đang kể một trải nghiệm cá nhân thật sự cụ thể).
+
+**Trước (cảnh phản ứng tưởng tượng):**
+> Thời gian xuất tệp 2 GB giảm từ 14 phút xuống còn 11 phút. Đó là kiểu cải thiện làm thay đổi cách cả nhóm nghĩ về công việc. Bạn sẽ cảm nhận rõ điều đó vào một chiều thứ Ba bận rộn khi có người đang chờ nhận tệp.
+
+**Sau:**
+> Xuất tệp 2 GB nay mất 11 phút, giảm từ 14 phút.
+
+**Giữ nguyên (trải nghiệm thật của người viết):**
+> Giảm thời gian xuất tệp từ 14 phút xuống 11 phút nghe qua có vẻ nhỏ, nhưng lúc khách sắp vào cuộc gọi mà còn đứng chờ thì đỡ hẳn.
 
 **Trước:**
 > Viện Thống kê Catalonia chính thức thành lập năm 1989, đánh dấu bước ngoặt quan trọng trong tiến trình phát triển thống kê khu vực tại Tây Ban Nha. Sáng kiến này nằm trong phong trào rộng lớn hơn nhằm phân quyền hành chính và nâng cao năng lực quản trị địa phương.
@@ -272,7 +281,10 @@ Dữ kiện gốc bên dưới thường đúng. Giữ dữ kiện, bóc lớp t
 
 **Cần soi:** *giới chuyên gia lập luận rằng* (*experts argue*), *giới quan sát nhận định* (*observers have cited*), *các báo cáo trong ngành* (*industry reports*), *một số nhà phê bình* (*some critics*), *nhiều ấn phẩm* (*several publications*); liệt kê tên báo lớn để nâng giá nhân vật (*được nhắc tới trên New York Times, BBC, Financial Times...*); *hiện diện mạng xã hội sôi nổi với hơn N người theo dõi*.
 
-**Vấn đề:** Mượn danh "chuyên gia" giấu mặt để chống lưng cho một ý kiến, hoặc liệt kê tên tờ báo uy tín thay cho nội dung thực tế. Nếu biết nguồn cụ thể và nội dung nguồn nói, hãy dẫn chính xác; nếu không, cắt phần kê tên hoặc ý kiến vô căn cứ. Lưu ý: văn bản không có trích dẫn chưa chắc là do AI, vì phần lớn bài viết đời thường không gắn chú thích nguồn.
+**Vấn đề:** Phân biệt rạch ròi giữa **ghi nhận thành tích thật** và **mượn uy tín vô danh**. Trong tiểu sử, hồ sơ tác giả hoặc trang giới thiệu thật, **giữ nguyên** tên ấn phẩm, lượng người theo dõi và trích dẫn nguồn cụ thể. Chỉ cắt khi *"chuyên gia cho rằng"* hoặc danh sách tên báo lớn được dùng để chống lưng thay cho lập luận thực tế. Nếu bản gốc đã có nguồn và nội dung cụ thể thì dẫn chính xác; nếu không thì cắt bỏ, không tự bịa nguồn từ trí nhớ. Lưu ý: văn bản không có trích dẫn chưa chắc là do AI, vì phần lớn bài viết đời thường không gắn chú thích nguồn.
+
+**Giữ nguyên (trong tiểu sử thật):**
+> Bài viết của bà từng đăng trên Financial Times và Wired. Bản tin của bà hiện có hơn 80.000 người đăng ký.
 
 **Trước (chuyên gia vô danh):**
 > Nhờ đặc điểm độc đáo, sông Haolai thu hút sự quan tâm của giới nghiên cứu và bảo tồn. Các chuyên gia tin rằng con sông đóng vai trò then chốt trong hệ sinh thái khu vực.
@@ -329,7 +341,7 @@ Các trình soạn thảo và mẫu sẵn cũng tạo định dạng gọn, như
 
 ### 21. Dấu ngoặc kép cong (`“...”`) `[Việt + Anh · Yếu đơn lẻ]`
 
-**Vấn đề:** Dùng ngoặc kép cong khi tài liệu gốc hoặc định dạng đích (Markdown, tài liệu kỹ thuật) dùng ngoặc kép thẳng (`"..."`). Vì nhiều trình soạn thảo tự động bẻ cong dấu ngoặc, dấu hiệu này là *yếu đơn lẻ*.
+**Vấn đề:** Dùng ngoặc kép cong khi tài liệu gốc hoặc định dạng đích (Markdown, tài liệu kỹ thuật) dùng ngoặc kép thẳng (`"..."`). Với văn xuôi mới viết lại, bám theo định dạng đích; riêng **trích dẫn trực tiếp sẵn có phải giữ nguyên từng ký tự, kể cả kiểu dấu ngoặc cong/thẳng hoặc đơn/kép gốc**. Vì nhiều trình soạn thảo tự động bẻ cong dấu ngoặc, dấu hiệu này là *yếu đơn lẻ*.
 
 ---
 

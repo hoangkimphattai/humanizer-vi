@@ -1,6 +1,6 @@
 {
   "name": "humanizer",
-  "version": "4.2.0-vi",
+  "version": "4.3.0-vi",
   "description": "Khử dấu vết AI cho văn bản Tiếng Việt & Tiếng Anh, giữ nguyên dữ kiện, code, trích dẫn.",
   "author": {
     "name": "HKPT (forked from blader)",

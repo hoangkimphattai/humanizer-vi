@@ -5,7 +5,7 @@
     "name": "hoangkimphattai",
     "url": "https://github.com/hoangkimphattai"
   },
-  "description": "Cài đặt Humanizer bản Việt hóa (v4.2.0-vi) dưới dạng plugin cho Claude Code.",
+  "description": "Cài đặt Humanizer bản Việt hóa (v4.3.0-vi) dưới dạng plugin cho Claude Code.",
   "plugins": [
     {
       "name": "humanizer",

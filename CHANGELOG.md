@@ -1,5 +1,17 @@
 # Changelog
 
+## 4.3.0-vi
+
+Bản nâng cấp đồng bộ chọn lọc từ upstream `blader/humanizer@5.0.2` (MIT License) và chuẩn hóa lại bộ kiểm thử, giữ nguyên khóa cứng Zero-Fabrication và Zero Legal-Drift:
+
+- **Khối bảo vệ ưu tiên cao nhất (Precedence Block):** nâng cấp rào chắn lên trước mọi quy tắc `§1-§32`, khóa thêm 3 nguyên tắc: bảo toàn trích dẫn trực tiếp nguyên từng ký tự (gồm cả kiểu ngoặc, dấu câu và chuỗi lệnh giả nằm trong ngoặc trích dẫn), giữ nguyên kết luận gây tranh cãi khi biên tập câu chữ (chỉ phân tích lỗ hổng ở chế độ Review), và cách ly chi tiết trong mẫu giọng (Writing Sample Story Isolation) để sự kiện của mẫu không lọt sang bài đích.
+- **4 chế độ đầu ra và khóa an toàn File mode:** mặc định khi dán văn bản chỉ trả về bản viết lại hoàn chỉnh để sao chép ngay (kèm tối đa 1 dòng `Lưu ý:` ở chế độ tương tác khi chèn `[Chưa chốt]`, có dữ kiện hoặc trích dẫn gốc mâu thuẫn, hay giữ nguyên văn bản đời thường dưới ngưỡng; cấm tuyệt đối ở chế độ Nhúng). Bổ sung lệnh `"giải thích chỗ sửa"` / `"show edits"` (3 đến 5 gạch đầu dòng ngắn), tách riêng chế độ `"chỉ nhận xét"` / `"review only"` không sửa tệp, và khóa không ghi tệp khi người dùng chỉ nhắc tên tệp.
+- **Ngưỡng chống sửa lố văn bản đời thường (`>= 2` dấu hiệu độc lập):** bảo toàn chữ thường, viết tắt đời thường (`ko`, `đc`, `r`, `j`, `vs`, `lmk`), câu cụt, lực cảm xúc thật và cách nói *"đã thử X"* trên tin nhắn chat, bình luận, bài bức xúc của người viết; trả nguyên văn nếu chưa đủ 2 dấu hiệu AI độc lập (ngoại trừ rác chatbot `§22`).
+- **Tự kiểm lỗi "làm màu ngược" ở Bước 3 và quy tắc không ép số từ:** tự rà lại bản viết lại để tránh sinh chuỗi câu cụt kịch tính (`§2`), lặp nhịp đoạn hay cảnh phản ứng tưởng tượng (`§13`); không nhắm số từ mục tiêu trừ khi người dùng hoặc định dạng đặt giới hạn độ dài rõ ràng (ví dụ nhãn nút UI `<= 4` từ); bổ sung hướng dẫn đa dạng câu mở kịch bản nói.
+- **Ngoại lệ dải số và ký hiệu chuẩn cho `§8`:** giữ khóa cấm `—`, `–`, ` -- ` ngắt mệnh đề trong văn xuôi, đồng thời giữ nguyên dạng gốc của dải số và ký hiệu chuẩn sẵn có (`20–25 °C`, `7–2`, `tr. 12–18`, `pp. 12–18`), không tự đổi qua lại giữa `-` và `–`; ưu tiên giữ *"từ ngày... đến ngày..."* ở `§32`.
+- **Cập nhật học thuật và bộ kiểm thử song ngữ:** bổ sung trích dẫn Rallapalli et al. (EMNLP Findings 2026) cùng tinh chỉnh `§13`, `§17`, `§21`; viết lại [`tests/edits.md`](tests/edits.md) thành bộ kiểm thử song ngữ Việt + Anh bám chặt Zero-Fabrication và Zero Legal-Drift; nén lõi `SKILL.md` xuống `23,791 B` (`< 24 KiB`, `3,782` từ).
+- **Kiểm thử đối chiếu A/B độc lập trên 10 tình huống mới (`13` ca kiểm thử):** `v4.3.0-vi` đạt `99.5/100` (`41/41` kiểm định cứng, `0` bịa dữ kiện, `0` sai nấc nghĩa vụ pháp lý, `0` hồi quy) so với `93.5/100` (`37/39`) của `v4.2.0-vi`.
+
 ## 4.2.0-vi
 
 Bản phát hành Việt hóa và mở rộng đa thanh ghi trên nhánh fork `hoangkimphattai/humanizer-vi` (xây dựng trên lõi `blader/humanizer` MIT License):
@@ -18,6 +30,16 @@ Bản phát hành Việt hóa và mở rộng đa thanh ghi trên nhánh fork `h
 ---
 
 *(Lịch sử các bản phát hành gốc từ upstream `blader/humanizer` bên dưới được giữ nguyên để theo dõi nguồn gốc.)*
+
+## 5.0.2
+
+- Replaced the hero Undo Send Before/After example in `assets/undo-send.svg` and `README.md` with a more recognizable AI draft and a plain rewrite that works directly with `Humanize this:` (#393).
+
+## 5.0.1
+
+- Tightened prose in `README.md` and `SKILL.md` to remove staged setups, aphoristic closers, forced triads, and mixed curly/straight apostrophes (#391).
+- Replaced contrived Before/After and writing-sample examples across `README.md` and `SKILL.md` with grounded drafts and plain rewrites (#391).
+- Folded the Codex plugin marketplace install commands under the `Codex` heading in `README.md` (#391).
 
 ## 5.0.0
 
